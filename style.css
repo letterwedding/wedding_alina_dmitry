@@ -539,6 +539,16 @@ a {
   line-height: .9;
 }
 
+.timing-date {
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+
 .timing-item strong {
   display: block;
   margin-bottom: 9px;
